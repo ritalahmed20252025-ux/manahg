@@ -1,0 +1,9 @@
+
+{
+  "name": "Manahij - Saudi Educational Portal",
+  "description": "A comprehensive educational platform for Saudi curricula, featuring textbooks, solutions, and exam papers with an AI-powered assistant.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
